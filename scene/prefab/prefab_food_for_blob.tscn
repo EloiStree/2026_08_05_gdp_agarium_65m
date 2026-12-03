@@ -5,9 +5,7 @@
 
 [node name="FoodForBlob" type="Node3D" unique_id=415872481]
 
-[node name="AgariumQuadXR" parent="." unique_id=1772331244 node_paths=PackedStringArray("_center_to_border_radius_anchor", "_center_anchor") instance=ExtResource("1_fe1fu")]
-_center_to_border_radius_anchor = NodePath("RadiusAnchor")
-_center_anchor = NodePath(".")
+[node name="AgariumQuadXR" parent="." unique_id=1772331244 instance=ExtResource("1_fe1fu")]
 
 [node name="PlaneLeftEye" parent="AgariumQuadXR" index="0" unique_id=223914617]
 surface_material_override/0 = ExtResource("2_c32hp")
@@ -15,7 +13,7 @@ surface_material_override/0 = ExtResource("2_c32hp")
 [node name="PlaneRightEye" parent="AgariumQuadXR" index="1" unique_id=1998324083]
 surface_material_override/0 = ExtResource("2_c32hp")
 
-[node name="RadiusAnchor" type="Node3D" parent="AgariumQuadXR" unique_id=1757523943]
+[node name="RadiusAnchor2" type="Node3D" parent="AgariumQuadXR" unique_id=1757523943]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
 
 [editable path="AgariumQuadXR"]
